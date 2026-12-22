@@ -1,0 +1,25 @@
+﻿# Stock imagery
+
+Room, workspace and materials references from [Unsplash](https://unsplash.com/license). Names below identify local files and photographers.
+
+- [lounge — @poojanclicks](https://unsplash.com/photos/modern-living-room-with-a-chic-neutral-color-scheme--jk2BBoQxSk) · [image](https://images.unsplash.com/photo-1745429523617-0d837856ca35)
+- [screen — @tomjejojose](https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-p2oz7Bkk5t4) · [image](https://images.unsplash.com/photo-1717140370275-7d847544b27b)
+- [suite — @kapil4167](https://unsplash.com/photos/a-living-room-with-a-couch-and-a-table-ZJinqjWGm9c) · [image](https://images.unsplash.com/photo-1645237455598-e8f02d706a4e)
+- [olive — @newleafdesigns](https://unsplash.com/photos/a-modern-bedroom-with-a-large-window-and-bed-mfFyocD9ttI) · [image](https://images.unsplash.com/photo-1771327811795-6197403af846)
+- [blue — @lotusdnp](https://unsplash.com/photos/a-kitchen-with-blue-cabinets-and-a-black-refrigerator-zFGBEikZoRg) · [image](https://images.unsplash.com/photo-1539922980492-38f6673af8dd)
+- [galley — @sdincseo](https://unsplash.com/photos/modern-u-shaped-kitchen-with-sleek-cabinetry-and-appliances-OVQqxYg3Az8) · [image](https://images.unsplash.com/photo-1755771984341-546c2a04f236)
+- [garden — @___atmos](https://unsplash.com/photos/modern-living-room-with-large-windows-overlooking-nature-aDtv0uDomA0) · [image](https://images.unsplash.com/photo-1758565811178-6341e9999f48)
+- [teak — @maverickframe](https://unsplash.com/photos/spacious-living-room-with-a-large-sofa-and-rustic-decor-Pgd0ed7Dd0s) · [image](https://images.unsplash.com/photo-1781794902242-f8578908d640)
+- [loft — @claybanks](https://unsplash.com/photos/modern-dining-and-living-area-with-large-windows-y8j0gmhtS-4) · [image](https://images.unsplash.com/photo-1773578978637-c9771e7a9913)
+- [studio — @byhomework](https://unsplash.com/photos/a-bright-room-with-a-sewing-machine-and-chair-F58PEKlsP_I) · [image](https://images.unsplash.com/photo-1764298493361-9f5c6b485927)
+- [samples — @erichuman](https://unsplash.com/photos/fabric-swatches-sketches-and-vase-on-a-table-kpipTG3gIk8) · [image](https://images.unsplash.com/photo-1770970831074-6e88b6cc260b)
+- [swatches — @kaboompics](https://unsplash.com/photos/hand-holding-color-swatches-over-blueprints-and-open-book-pdCTX1harH4) · [image](https://images.unsplash.com/photo-1667400104764-a5fd01a919b0)
+- [office — @drazkiewicz_architekt](https://unsplash.com/photos/a-room-with-a-table-and-chairs-XORfEIs_LTk) · [image](https://images.unsplash.com/photo-1657978837950-03646a7c7b9e)
+- [atrium — @harisillahi](https://unsplash.com/photos/modern-lobby-with-a-unique-staircase-and-seating-area-f0RQrZhEe2Q) · [image](https://images.unsplash.com/photo-1759462692380-08be88ad26f1)
+- [villa — @jonathanborba](https://unsplash.com/photos/brown-wooden-table-near-swimming-pool-23fOdH9Zrwc) · [image](https://images.unsplash.com/photo-1602774895672-b553538bceb9)
+- [linen — @framesforyourheart](https://unsplash.com/photos/brown-wooden-bed-frame-with-white-cover-beside-brown-wooden-nightstand-FqqiAvJejto) · [image](https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd)
+- [hero — @spacejoy](https://unsplash.com/photos/white-and-brown-living-room-set-9M66C_w_ToM) · [image](https://images.unsplash.com/photo-1618221195710-dd6b41faaea6)
+- [kitchen — @figmentprints](https://unsplash.com/photos/modern-kitchen-with-island-and-large-window-VgyN_CWXQVM) · [image](https://images.unsplash.com/photo-1617228069096-4638a7ffc906)
+- [wood — @framesforyourheart](https://unsplash.com/photos/brown-wooden-kitchen-cabinet-JDBVXignFdA) · [image](https://images.unsplash.com/photo-1512916194211-3f2b7f5f7de3)
+- [bedroom — @iwood](https://unsplash.com/photos/gray-bed-in-bedroom-R5v8Xtc0ecg) · [image](https://images.unsplash.com/photo-1562438668-bcf0ca6578f0)
+- [calm — @poojanclicks](https://unsplash.com/photos/modern-living-room-with-a-cream-sofa-and-coffee-tables-XWRW66qiRp8) · [image](https://images.unsplash.com/photo-1768144092684-c1a5dd6c7aad)
